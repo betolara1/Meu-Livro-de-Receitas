@@ -101,6 +101,7 @@ Node 20+ e um MongoDB rodando (local ou Atlas):
 npm install --legacy-peer-deps
 echo "MONGODB_URI=mongodb://localhost:27017" > .env.local
 echo "DB_NAME=livro_receitas" >> .env.local
+echo "NEXT_PUBLIC_GEMINI_API_KEY=sua_chave" >> .env.local
 npm run dev                          # http://localhost:3000
 ```
 

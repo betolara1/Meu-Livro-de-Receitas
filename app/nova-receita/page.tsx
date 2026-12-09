@@ -249,7 +249,7 @@ export default function NewRecipePage() {
 
       console.log("[v0] Enviando para API Gemini...")
       const response = await fetch(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyA0mqYWuVSye6qfOmfe0lsT8SwVe0swXuM",
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${process.env.NEXT_PUBLIC_GEMINI_API_KEY ?? ""}`,
         {
           method: "POST",
           headers: {
