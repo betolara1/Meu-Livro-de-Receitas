@@ -159,16 +159,6 @@ npm test
 
 ---
 
-## 🗺️ Próximos passos
-
-- [ ] Prints e GIF da receita por foto neste README
-- [ ] Autenticação na versão web
-- [ ] Receita por foto também na web
-- [ ] Testes do app mobile
-- [ ] Atualizar o `docker-compose.yml` para MongoDB (ainda sobe MySQL, da versão anterior)
-
----
-
 ## 👨‍💻 Autor
 
 **Roberto Kantovitz Lara**, desenvolvedor Java Full Stack
